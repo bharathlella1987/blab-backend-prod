@@ -1,2 +1,2 @@
-# blab-backend-prod
-python Repo for Bharath Lab
+# This is a prod python repository is for backend developers. 
+The infra was last modified by: Bharath Lella
